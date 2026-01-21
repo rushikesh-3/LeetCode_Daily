@@ -28,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3315-construct-the-minimum-bitwise-array-ii) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
