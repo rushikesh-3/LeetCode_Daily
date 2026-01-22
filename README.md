@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0930-binary-subarrays-with-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3315-construct-the-minimum-bitwise-array-ii) |
@@ -15,16 +16,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0930-binary-subarrays-with-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
 |  |
 | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0930-binary-subarrays-with-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Hash Table
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0930-binary-subarrays-with-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
