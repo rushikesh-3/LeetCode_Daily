@@ -9,11 +9,8 @@ class Solution {
         }
 
         for(int i=1;i<n;i++){
-            List<Integer> ls=new ArrayList<>();
             if((arr[i]-arr[i-1])==min){
-                ls.add(arr[i-1]);
-                ls.add(arr[i]);
-                list.add(ls);
+                list.add(Arrays.asList(arr[i - 1], arr[i]));
             }
         }
 
