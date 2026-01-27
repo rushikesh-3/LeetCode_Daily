@@ -33,7 +33,7 @@ class Solution {
                 }
                 dup.add(curr.val);
             }
-            ans.add(new ArrayList<>(dup));
+            ans.add(dup);
         }
         return ans;
     }
