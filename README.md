@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0039-combination-sum) |
 | [0075-sort-colors](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0075-sort-colors) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0904-fruit-into-baskets](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0992-subarrays-with-k-different-integers) |
@@ -125,5 +126,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0938-range-sum-of-bst](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0938-range-sum-of-bst) |
 <!---LeetCode Topics End-->
