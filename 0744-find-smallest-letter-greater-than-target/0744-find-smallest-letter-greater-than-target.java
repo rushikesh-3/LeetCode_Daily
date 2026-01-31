@@ -1,9 +1,8 @@
 class Solution {
     public char nextGreatestLetter(char[] letters, char target) {
-        int n=(int)target;
-        for(char c:letters){
-            int num=(int)c;
-            if(num>n) return c;
+        
+        for(int i=0;i<letters.length;i++){
+            if(target<letters[i]) return letters[i];
         }
         return letters[0];
     }
