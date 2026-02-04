@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3315-construct-the-minimum-bitwise-array-ii) |
 | [3637-trionic-array-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3637-trionic-array-i) |
+| [3668-restore-finishing-order](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3668-restore-finishing-order) |
 ## Sliding Window
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [3668-restore-finishing-order](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3668-restore-finishing-order) |
 ## Bit Manipulation
 |  |
 | ------- |
