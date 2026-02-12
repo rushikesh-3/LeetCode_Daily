@@ -1,21 +1,42 @@
-/**
- * Definition for a binary tree node.
- * public class TreeNode {
- *     int val;
- *     TreeNode left;
- *     TreeNode right;
- *     TreeNode(int x) { val = x; }
- * }
- */
 class Solution {
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
-        if(root==null || p==root || q==root) return root;
+        if(root == null) return null;
 
-        TreeNode l=lowestCommonAncestor(root.left,p,q);
-        TreeNode r=lowestCommonAncestor(root.right,p,q);
-        if(l==null && r==null) return null;
-        if(l==null) return r;
-        if(r==null) return l;
-        return root;
+        List<TreeNode> l1 = new ArrayList<>();
+        List<TreeNode> l2 = new ArrayList<>();
+
+        helper(root, p, l1);
+        helper(root, q, l2);
+
+        int i = 0;
+        TreeNode ans = null;
+
+        while(i < l1.size() && i < l2.size()){
+            if(l1.get(i) == l2.get(i)){
+                ans = l1.get(i);
+            } else {
+                break;
+            }
+            i++;
+        }
+
+        return ans;
+    }
+
+    public boolean helper(TreeNode root, TreeNode target, List<TreeNode> l){
+        if(root == null) return false;
+
+        l.add(root);
+
+        if(root == target){
+            return true;
+        }
+
+        if(helper(root.left, target, l) || helper(root.right, target, l)){
+            return true;
+        }
+
+        l.remove(l.size()-1);
+        return false;
     }
 }
