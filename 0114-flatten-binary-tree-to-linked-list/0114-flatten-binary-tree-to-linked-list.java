@@ -14,19 +14,17 @@
  * }
  */
 class Solution {
+    TreeNode prev;
     public void flatten(TreeNode root) {
        if(root==null) return ;
-       Stack<TreeNode> st=new Stack<>();
+       
+       flatten(root.right);
+       flatten(root.left);
+       
+       root.left=null;
+       root.right=prev;
 
-       st.push(root);
-
-       while(!st.isEmpty()){
-            TreeNode curr=st.pop();
-            if(curr.right!=null) st.push(curr.right);
-            if(curr.left!=null) st.push(curr.left);
-            curr.left=null;
-            curr.right= st.isEmpty()?null:st.peek();
-       }
+        prev=root;
     }
     
 }
