@@ -14,25 +14,19 @@
  * }
  */
 class Solution {
-    List<TreeNode> ls=new ArrayList<>();
-
     public void flatten(TreeNode root) {
-        helper(root);
-        TreeNode cur=new TreeNode();
-        cur=root;
-        for(int i=1;i<ls.size();i++){
-            root.left=null;
-            root.right=ls.get(i);
-            root=root.right;
-        }
-        root=cur;
-        return ;
-    }
-    public void helper(TreeNode root){
-        if(root==null) return;
-        ls.add(root);
-        helper(root.left);
-        helper(root.right);
-    }
+       if(root==null) return ;
+       Stack<TreeNode> st=new Stack<>();
 
+       st.push(root);
+
+       while(!st.isEmpty()){
+            TreeNode curr=st.pop();
+            if(curr.right!=null) st.push(curr.right);
+            if(curr.left!=null) st.push(curr.left);
+            curr.left=null;
+            curr.right= st.isEmpty()?null:st.peek();
+       }
+    }
+    
 }
