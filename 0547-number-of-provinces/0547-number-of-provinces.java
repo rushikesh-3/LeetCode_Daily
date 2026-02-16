@@ -19,12 +19,11 @@ class Solution {
 
         boolean []vis=new boolean[n];
         int ans=0;
-       
 
         for(int i=0;i<n;i++){
             if(!vis[i]){
                 ans++;
-                dfs(graph,i,vis);  
+                bfs(graph,i,vis);  
             }
         }
 
@@ -32,12 +31,19 @@ class Solution {
 
     }
 
-    private void dfs(List<List<Integer>> graph,int node,boolean[] vis){
+    private void bfs(List<List<Integer>> graph,int node,boolean[] vis){
+        
+        Queue<Integer> q=new LinkedList<>();
+        q.offer(node);
         vis[node]=true;
 
-        for(int i:graph.get(node)){
-            if(!vis[i]){
-                dfs(graph,i,vis);
+        while(!q.isEmpty()){
+            int cur=q.poll();
+            for(int i:graph.get(cur)){
+                if(!vis[i]){
+                    vis[i]=true;
+                    q.offer(i);
+                }
             }
         }
     }
