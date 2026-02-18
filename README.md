@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0067-add-binary) |
 | [0222-count-complete-tree-nodes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0222-count-complete-tree-nodes) |
+| [0693-binary-number-with-alternating-bits](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0693-binary-number-with-alternating-bits) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3315-construct-the-minimum-bitwise-array-ii) |
