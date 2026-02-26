@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0222-count-complete-tree-nodes) |
 | [0693-binary-number-with-alternating-bits](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0693-binary-number-with-alternating-bits) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3315-construct-the-minimum-bitwise-array-ii) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0696-count-binary-substrings](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0696-count-binary-substrings) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Math
 |  |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0067-add-binary) |
+| [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [3379-transformed-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3379-transformed-array) |
 ## Queue
 |  |
