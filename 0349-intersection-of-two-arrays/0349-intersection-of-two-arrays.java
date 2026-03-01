@@ -2,24 +2,30 @@ class Solution {
     public int[] intersection(int[] nums1, int[] nums2) {
         int n=nums1.length;
         int m=nums2.length;
-        Set<Integer> s=new HashSet<>();
-        Set<Integer> ans=new HashSet<>();
         
-        for(int i:nums1){
-            s.add(i);
-        }
-
-        for(int i:nums2){
-            if(s.contains(i)){
-                ans.add(i);
+        int i=0,j=0;
+        Arrays.sort(nums1);
+        Arrays.sort(nums2);
+        Set<Integer> set=new HashSet<>();
+        while(i<n && j<m){
+            if(nums1[i]==nums2[j]){
+                set.add(nums1[i]);
+                i++;
+                j++;
+            }
+            else if(nums1[i]<nums2[j]){
+                i++;
+            }
+            else{
+                j++;
             }
         }
-
-        int[] res=new int[ans.size()];
-        int j=0;
-        for(int i:ans){
-            res[j++]=i;
+        
+        int[] arr=new int[set.size()];
+        int k=0;
+        for(int num:set){
+            arr[k++]=num;
         }
-        return res;
+        return arr;
     }
 }
