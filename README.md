@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0283-move-zeroes) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0904-fruit-into-baskets](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0904-fruit-into-baskets) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0283-move-zeroes) |
 | [0696-count-binary-substrings](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0696-count-binary-substrings) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 ## Greedy
