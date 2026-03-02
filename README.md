@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0067-add-binary) |
 | [0222-count-complete-tree-nodes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0222-count-complete-tree-nodes) |
+| [0287-find-the-duplicate-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0287-find-the-duplicate-number) |
 | [0693-binary-number-with-alternating-bits](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0693-binary-number-with-alternating-bits) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0696-count-binary-substrings](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0696-count-binary-substrings) |
 | [0881-boats-to-save-people](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0881-boats-to-save-people) |
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0222-count-complete-tree-nodes) |
+| [0287-find-the-duplicate-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0938-range-sum-of-bst](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0938-range-sum-of-bst) |
