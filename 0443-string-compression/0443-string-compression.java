@@ -1,0 +1,29 @@
+class Solution {
+    public int compress(char[] chars) {
+        int n=chars.length;
+        StringBuilder sb=new StringBuilder();
+        int cnt=1;
+        for(int i=0;i<n-1;i++){
+            if(chars[i]==chars[i+1]){
+                cnt++;
+            }
+            else{
+                sb.append(chars[i]);
+                if(cnt>1){
+                    sb.append(cnt);
+                }
+                cnt=1;
+            }
+        }
+        sb.append(chars[n-1]);
+        if(cnt>1){
+            sb.append(cnt);
+        }
+
+        for(int i=0;i<sb.length();i++){
+            chars[i]=sb.charAt(i);
+        }
+
+        return sb.length();
+    }
+}
