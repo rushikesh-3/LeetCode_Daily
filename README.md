@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0424-longest-repeating-character-replacement) |
+| [0443-string-compression](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0696-count-binary-substrings) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0696-count-binary-substrings) |
 | [0881-boats-to-save-people](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0977-squares-of-a-sorted-array) |
