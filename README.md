@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2938-separate-black-and-white-balls](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2938-separate-black-and-white-balls) |
 ## Math
 |  |
 | ------- |
@@ -144,12 +145,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0977-squares-of-a-sorted-array) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2938-separate-black-and-white-balls](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2938-separate-black-and-white-balls) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0011-container-with-most-water) |
 | [0881-boats-to-save-people](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0881-boats-to-save-people) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2938-separate-black-and-white-balls](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2938-separate-black-and-white-balls) |
 ## Sorting
 |  |
 | ------- |
