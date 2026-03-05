@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0988-smallest-string-starting-from-leaf](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Math
 |  |
