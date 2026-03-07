@@ -1,23 +1,16 @@
 class Solution {
     public int minOperations(String[] logs) {
-        int ans=0;
+        int depth = 0;
 
-        for(String st:logs){
-            if(ans<0) ans=0;
-            int cnt=0;
-            for(char ch:st.toCharArray()){
-                if(ch=='.'){
-                    cnt++;
-                }
+        for(String log : logs){
+            if(log.equals("../")){
+                if(depth > 0) depth--;
             }
-            if(cnt==2){
-                ans--;
-            }
-            else if(cnt==1) continue;
-            else{
-                ans++;
+            else if(!log.equals("./")){
+                depth++;
             }
         }
-        return ans<0?0:ans;
+
+        return depth;
     }
 }
