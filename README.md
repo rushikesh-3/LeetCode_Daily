@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0746-min-cost-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0746-min-cost-climbing-stairs) |
 | [0881-boats-to-save-people](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0905-sort-array-by-parity) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0392-is-subsequence) |
+| [0746-min-cost-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0746-min-cost-climbing-stairs) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2140-solving-questions-with-brainpower](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2140-solving-questions-with-brainpower) |
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3129-find-all-possible-stable-binary-arrays-i) |
