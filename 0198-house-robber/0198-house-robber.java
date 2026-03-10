@@ -1,21 +1,25 @@
 class Solution {
-    static int memo[];
+    int[] dp;
     public int rob(int[] nums) {
         int n=nums.length;
-        memo=new int[nums.length+1];
-        Arrays.fill(memo,-1);
-        return helper(nums,n-1);
+
+        if(n==1)return nums[0];
+
+        dp = new int[n];
+
+        Arrays.fill(dp,-1);
+
+        return solve(0,n-1,nums);
     }
-    
-    static int helper(int[] nums,int n){
-        if(n==0) return nums[0];
-        if(n<0) return 0;
 
-        if(memo[n]!=-1) return memo[n];
+    public int solve(int start , int end , int[] nums){
+        if( start > end ) return 0;
 
-        int left=nums[n]+helper(nums,n-2);
-        int right=helper(nums,n-1);
+        if( dp[start] != -1) return dp[start];
 
-        return (memo[n]=Math.max(left,right)); 
+        int pick = nums[start] + solve( start+2 , end , nums);
+        int notpick = solve( start+1 , end , nums);
+
+        return dp[start]=Math.max(pick,notpick);
     }
 }
