@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0011-container-with-most-water) |
 | [0039-combination-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0063-unique-paths-ii) |
 | [0091-decode-ways](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0091-decode-ways) |
 | [0120-triangle](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0063-unique-paths-ii) |
 | [0130-surrounded-regions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
