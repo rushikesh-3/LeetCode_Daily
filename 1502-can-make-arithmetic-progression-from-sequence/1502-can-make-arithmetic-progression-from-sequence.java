@@ -1,13 +1,14 @@
 class Solution {
     public boolean canMakeArithmeticProgression(int[] arr) {
         Arrays.sort(arr);
-        int d=arr[1]-arr[0];
-
-        for(int i=1;i<arr.length-1;i++){
-            int val=arr[i+1]-arr[i];
-            if(val!=d) return false;
+        int diff=arr[1]-arr[0];
+        int i=2;
+        while(i<arr.length){
+            if((arr[i]-arr[i-1])!=diff){
+                return false;
+            }
+            i++;
         }
-
-        return true;
+    return true;
     }
 }
