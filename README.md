@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1004-max-consecutive-ones-iii) |
 | [1200-minimum-absolute-difference](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1200-minimum-absolute-difference) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1248-count-number-of-nice-subarrays) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0790-domino-and-tromino-tiling) |
 | [1143-longest-common-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1143-longest-common-subsequence) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2140-solving-questions-with-brainpower](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2140-solving-questions-with-brainpower) |
@@ -416,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 | [3212-count-submatrices-with-equal-frequency-of-x-and-y](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3212-count-submatrices-with-equal-frequency-of-x-and-y) |
