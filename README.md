@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0221-maximal-square) |
 | [0239-sliding-window-maximum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0287-find-the-duplicate-number) |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0221-maximal-square) |
 | [0322-coin-change](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0392-is-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0063-unique-paths-ii) |
 | [0130-surrounded-regions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
+| [0221-maximal-square](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0221-maximal-square) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1582-special-positions-in-a-binary-matrix) |
