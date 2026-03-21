@@ -9,11 +9,8 @@ class Solution {
             char r=s.charAt(right);
             
             if(str.contains(String.valueOf(l)) && str.contains(String.valueOf(r))){
-                sb.deleteCharAt(right);
-                sb.deleteCharAt(left);
-                sb.insert(left,r);
-                sb.insert(right,l);
-                
+                sb.setCharAt(left, r);
+                sb.setCharAt(right, l);
                 left++;
                 right--;
             }
