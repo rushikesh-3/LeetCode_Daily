@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0257-binary-tree-paths) |
+| [0345-reverse-vowels-of-a-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0443-string-compression) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0287-find-the-duplicate-number) |
+| [0345-reverse-vowels-of-a-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0443-string-compression) |
