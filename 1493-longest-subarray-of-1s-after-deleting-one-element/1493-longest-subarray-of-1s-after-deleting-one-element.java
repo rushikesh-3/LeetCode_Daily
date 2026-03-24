@@ -15,7 +15,7 @@ class Solution {
             }
             
             ans=Math.max(ans,right-left);
-           // System.out.print(ans+" ");
+           
         }
         return ans;
     }
