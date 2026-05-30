@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0740-delete-and-earn](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0740-delete-and-earn) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0392-is-subsequence) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0075-sort-colors) |
+| [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0881-boats-to-save-people](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0905-sort-array-by-parity) |
