@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0011-container-with-most-water) |
 | [0039-combination-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0039-combination-sum) |
+| [0049-group-anagrams](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0075-sort-colors) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0067-add-binary) |
 | [0091-decode-ways](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0125-valid-palindrome) |
@@ -245,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
