@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0067-add-binary) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0263-ugly-number) |
