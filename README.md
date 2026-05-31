@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0904-fruit-into-baskets](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0992-subarrays-with-k-different-integers) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0740-delete-and-earn](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0740-delete-and-earn) |
 | [0904-fruit-into-baskets](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0930-binary-subarrays-with-sum) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0696-count-binary-substrings) |
 | [0844-backspace-string-compare](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0844-backspace-string-compare) |
