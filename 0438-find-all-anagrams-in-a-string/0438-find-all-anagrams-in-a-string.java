@@ -5,26 +5,20 @@ class Solution {
         int m=t.length();
         if(m>n) return ls;
 
-        Set<String> set=new HashSet<>();
-        int[] c=new int[26];
-        StringBuilder sbb=new StringBuilder();
-        for(int j=0;j<m;j++){
-            c[t.charAt(j)-'a']++;
+        int[] win=new int[26];
+        int[] tar=new int[26];
+
+        for(int i=0;i<m;i++){
+            win[s.charAt(i)-'a']++;
+            tar[t.charAt(i)-'a']++;
         }
-        sbb.append(Arrays.toString(c));
-        String sss=sbb.toString();
-        set.add(sss);
-        for(int i=0;i<=n-m;i++){
-            int[] ch=new int[26];
-            StringBuilder sb=new StringBuilder();
-            for(int j=i;j<i+m;j++){
-                ch[s.charAt(j)-'a']++;
-            }
-            sb.append(Arrays.toString(ch));
-            String ss=sb.toString();
-            if(set.contains(ss)){
-                ls.add(i);
-            }
+
+        if(Arrays.equals(tar,win)) ls.add(0);
+
+        for(int i=m;i<n;i++){
+            win[s.charAt(i)-'a']++;
+            win[s.charAt(i-m)-'a']--;
+            if(Arrays.equals(tar,win)) ls.add(i-m+1);
         }
         return ls;
     }
