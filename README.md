@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0063-unique-paths-ii) |
+| [0073-set-matrix-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
@@ -495,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0063-unique-paths-ii) |
+| [0073-set-matrix-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0073-set-matrix-zeroes) |
 | [0130-surrounded-regions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0221-maximal-square) |
