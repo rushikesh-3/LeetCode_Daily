@@ -10,7 +10,7 @@ class Solution {
             int[] temp=intervals[i];
             if(pre[1]>=temp[0]){
                 pre[1]=Math.max(pre[1],temp[1]);
-                
+                pre[0]=Math.min(pre[0],temp[0]);
             }
             else{
                 ans.add(pre);
