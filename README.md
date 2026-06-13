@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2293-min-max-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2293-min-max-game) |
 | [2574-left-and-right-sum-differences](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2574-left-and-right-sum-differences) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
@@ -476,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2293-min-max-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2293-min-max-game) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3379-transformed-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3379-transformed-array) |
 | [3838-weighted-word-mapping](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3838-weighted-word-mapping) |
