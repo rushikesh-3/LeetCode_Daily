@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0067-add-binary) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0263-ugly-number) |
+| [0390-elimination-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0390-elimination-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1248-count-number-of-nice-subarrays) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
@@ -567,5 +568,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0390-elimination-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0390-elimination-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
