@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1587-bank-account-summary-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1587-bank-account-summary-ii) |
 | [1661-average-time-of-process-per-machine](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1661-average-time-of-process-per-machine) |
 | [3421-find-students-who-improved](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3421-find-students-who-improved) |
+| [3436-find-valid-emails](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3436-find-valid-emails) |
 ## String
 |  |
 | ------- |
