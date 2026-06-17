@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0263-ugly-number) |
 | [0390-elimination-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0390-elimination-game) |
@@ -509,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0063-unique-paths-ii) |
+| [0070-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0091-decode-ways) |
 | [0118-pascals-triangle](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0119-pascals-triangle-ii) |
@@ -598,4 +600,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2221-find-triangular-sum-of-an-array) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
