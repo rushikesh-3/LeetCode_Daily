@@ -439,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0145-binary-tree-postorder-traversal) |
+| [0155-min-stack](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0155-min-stack) |
 | [0844-backspace-string-compare](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0844-backspace-string-compare) |
 | [1598-crawler-log-folder](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1598-crawler-log-folder) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -611,4 +612,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0070-climbing-stairs) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
