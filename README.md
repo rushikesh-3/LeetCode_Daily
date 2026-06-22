@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1587-bank-account-summary-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1587-bank-account-summary-ii) |
 | [1661-average-time-of-process-per-machine](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1661-average-time-of-process-per-machine) |
 | [1789-primary-department-for-each-employee](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1789-primary-department-for-each-employee) |
+| [1907-count-salary-categories](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1907-count-salary-categories) |
 | [1934-confirmation-rate](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1934-confirmation-rate) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
