@@ -1,27 +1,27 @@
 class Solution {
     public int[][] floodFill(int[][] image, int sr, int sc, int color) {
         if(image[sr][sc]==color) return image;
-        
-        int co=image[sr][sc];
+
+        int col=image[sr][sc];
+        image[sr][sc]=color;
         Queue<int[]> q=new ArrayDeque<>();
         q.offer(new int[]{sr,sc});
-        image[sr][sc]=color;
 
-        int[][] d={{-1,0},{1,0},{0,-1},{0,1}}; 
+        int[][] dir={{0,-1},{0,1},{1,0},{-1,0}};
+
         while(!q.isEmpty()){
-            int[] cur=q.poll();
-            
-            for(int[] i:d){
-                int x=cur[0]+i[0];
-                int y=cur[1]+i[1];
+            int[] a=q.poll();
 
-                if(x<image.length && x>=0 && y<image[0].length && y>=0 && image[x][y]==co ){
+            for(int[] i:dir){
+                int x=a[0]+i[0];
+                int y=a[1]+i[1];
+
+                if(x>=0 && x<image.length && y>=0 && y<image[0].length && image[x][y]==col){
                     image[x][y]=color;
                     q.offer(new int[]{x,y});
                 }
             }
         }
-
         return image;
     }
 }
