@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0322-coin-change) |
 | [0334-increasing-triplet-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0334-increasing-triplet-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
+| [0695-max-area-of-island](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0695-max-area-of-island) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0724-find-pivot-index](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
@@ -411,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0322-coin-change) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -479,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
 | [0938-range-sum-of-bst](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0938-range-sum-of-bst) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0988-smallest-string-starting-from-leaf) |
@@ -575,6 +578,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0695-max-area-of-island) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Graph Theory
 |  |
@@ -589,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0221-maximal-square) |
+| [0695-max-area-of-island](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1582-special-positions-in-a-binary-matrix) |
