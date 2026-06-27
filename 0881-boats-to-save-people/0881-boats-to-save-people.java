@@ -1,18 +1,16 @@
 class Solution {
-    public int numRescueBoats(int[] arr, int limit) {
-        int n=arr.length;
+    public int numRescueBoats(int[] people, int limit) {
+        Arrays.sort(people);
 
-        Arrays.sort(arr);
-        int i=0,j=n-1;
+        int p1=0,p2=people.length-1;
         int cnt=0;
-        while(i<=j){ 
-            if((arr[i]+arr[j])<=limit){
-                i++;
+        while(p1<=p2){
+            if((people[p2]+people[p1])<=limit){
+                p1++;
             }
-            cnt++;            
-            j--;
+            p2--;
+            cnt++;
         }
-
         return cnt;
     }
 }
