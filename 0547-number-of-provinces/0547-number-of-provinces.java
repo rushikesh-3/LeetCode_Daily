@@ -1,48 +1,46 @@
 class Solution {
     public int findCircleNum(int[][] isConnected) {
-        List<List<Integer>> graph=new ArrayList<>();
+        List<List<Integer>> ls=new ArrayList<>();
 
         int n=isConnected.length;
 
         for(int i=0;i<n;i++){
-            graph.add(new ArrayList<>());
+            ls.add(new ArrayList<>());
         }
 
         for(int i=0;i<n;i++){
-            for(int j=i+1;j<n;j++){
-                if(isConnected[i][j]==1){
-                    graph.get(i).add(j);
-                    graph.get(j).add(i);
+            for(int j=0;j<n;j++){
+                if(isConnected[i][j]==1 && i!=j){
+                    ls.get(i).add(j);
+                    ls.get(j).add(i);
                 }
             }
         }
 
-        boolean []vis=new boolean[n];
-        int ans=0;
-
+        boolean[] vis=new boolean[n];
+        int cnt=0;
         for(int i=0;i<n;i++){
             if(!vis[i]){
-                ans++;
-                bfs(graph,i,vis);  
+                cnt++;
+                dfs(vis,ls,i);
             }
         }
 
-        return ans;
-
+        return cnt;
     }
 
-    private void bfs(List<List<Integer>> graph,int node,boolean[] vis){
-        
-        Queue<Integer> q=new LinkedList<>();
-        q.offer(node);
-        vis[node]=true;
+    public void dfs(boolean[] vis,List<List<Integer>> ls,int i){
+
+        Queue<Integer> q=new ArrayDeque<>();
+        vis[i]=true;
+        q.offer(i);
 
         while(!q.isEmpty()){
-            int cur=q.poll();
-            for(int i:graph.get(cur)){
-                if(!vis[i]){
-                    vis[i]=true;
-                    q.offer(i);
+            int x=q.poll();
+            for(int j:ls.get(x)){
+                if(!vis[j]){
+                    vis[j]=true;
+                    q.offer(j);
                 }
             }
         }
