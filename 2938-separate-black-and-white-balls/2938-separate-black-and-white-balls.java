@@ -1,11 +1,18 @@
 class Solution {
     public long minimumSteps(String s) {
-        long cnt=0;
-        int ones=0;
-        for(char ch:s.toCharArray()){
-            if(ch=='1') ones++;
-            else cnt+=ones;
+        int n=s.length();
+        long ans=0;
+        int left=0;
+        char[] ch=s.toCharArray();
+        for(int i=0;i<n;i++){
+            if(s.charAt(i)=='0'){
+                ans+=(i-left);
+                char c=ch[i];
+                ch[i]=ch[left];
+                ch[left]=c;
+                left++;
+            }
         }
-        return cnt;
+        return ans;
     }
 }
