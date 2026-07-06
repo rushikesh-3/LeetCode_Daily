@@ -1,15 +1,15 @@
 class Solution {
     public int findCircleNum(int[][] isConnected) {
-        List<List<Integer>> ls=new ArrayList<>();
-
+        int ans=0;
         int n=isConnected.length;
+        int m=isConnected[0].length;
+        List<List<Integer>> ls=new ArrayList<>();
 
         for(int i=0;i<n;i++){
             ls.add(new ArrayList<>());
         }
-
         for(int i=0;i<n;i++){
-            for(int j=0;j<n;j++){
+            for(int j=0;j<m;j++){
                 if(isConnected[i][j]==1 && i!=j){
                     ls.get(i).add(j);
                     ls.get(j).add(i);
@@ -18,29 +18,27 @@ class Solution {
         }
 
         boolean[] vis=new boolean[n];
-        int cnt=0;
+
         for(int i=0;i<n;i++){
             if(!vis[i]){
-                cnt++;
-                dfs(vis,ls,i);
+                ans++;
+                dfs(vis,i,ls);
             }
         }
 
-        return cnt;
+        return ans;
     }
 
-    public void dfs(boolean[] vis,List<List<Integer>> ls,int i){
-
-        Queue<Integer> q=new ArrayDeque<>();
-        vis[i]=true;
-        q.offer(i);
-
+    public void dfs(boolean[] vis,int node,List<List<Integer>> ls){
+        Queue<Integer> q=new LinkedList<>();
+        q.add(node);
+        vis[node]=true;
         while(!q.isEmpty()){
             int x=q.poll();
-            for(int j:ls.get(x)){
-                if(!vis[j]){
-                    vis[j]=true;
-                    q.offer(j);
+            for(int i:ls.get(x)){
+                if(!vis[i]){
+                    vis[i]=true;
+                    q.offer(i);
                 }
             }
         }
