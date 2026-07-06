@@ -5,15 +5,17 @@ class Solution {
             return a[0]-b[0];
         });
 
-        int cnt=0;
-        int d = arr[0][1];
+        List<int[]> ls=new ArrayList<>();
+        ls.add(arr[0]);
+
         for(int i=1;i<arr.length;i++){
-            if(arr[i][1]<=d){
-                cnt++;
-            }else{
-                d=arr[i][1];
+            int[] k=ls.get(ls.size()-1);
+            if(k[0]<=arr[i][0] && k[1]>=arr[i][1]){
+                continue;
             }
+            ls.add(arr[i]);
         }
-        return arr.length-cnt;
+
+        return ls.size();
     }
 }
