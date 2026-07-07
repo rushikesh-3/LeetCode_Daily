@@ -1,14 +1,21 @@
 class Solution {
     public boolean isHappy(int n) {
-        while (n >= 10) {
-            int sum = 0;
-            while (n > 0) {
-                sum += Math.pow(n % 10, 2);
-                n /= 10;
+        Set<Long> s=new HashSet<>();
+
+        while(n!=1){
+            int t=n;
+            long ans=0;
+            while(t!=0){
+                int num=t%10;
+                ans=ans+(num*num);
+                t=t/10;
             }
-            n = sum;
+            if(s.contains(ans)){
+                return false;
+            }
+            s.add(ans);
+            n=(int)ans;
         }
-        
-        return n==1 || n==7;
+        return true;
     }
 }
