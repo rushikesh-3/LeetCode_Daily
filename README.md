@@ -448,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1254-number-of-closed-islands) |
 | [1905-count-sub-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1905-count-sub-islands) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
 | ------- |
@@ -522,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1254-number-of-closed-islands) |
 | [1905-count-sub-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1905-count-sub-islands) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -619,11 +621,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1254-number-of-closed-islands) |
 | [1905-count-sub-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1905-count-sub-islands) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2685-count-the-number-of-complete-components) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0547-number-of-provinces) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2685-count-the-number-of-complete-components) |
 ## Matrix
 |  |
 | ------- |
