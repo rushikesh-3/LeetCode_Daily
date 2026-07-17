@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0213-house-robber-ii) |
 | [0219-contains-duplicate-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0219-contains-duplicate-ii) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0263-ugly-number) |
 | [0390-elimination-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0390-elimination-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1248-count-number-of-nice-subarrays) |
@@ -551,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0204-count-primes) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3546-equal-sum-grid-partition-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3546-equal-sum-grid-partition-i) |
@@ -683,6 +686,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0204-count-primes) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2221-find-triangular-sum-of-an-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
