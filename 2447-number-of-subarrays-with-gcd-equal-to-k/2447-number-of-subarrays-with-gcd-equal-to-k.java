@@ -8,6 +8,7 @@ class Solution {
             for(int j=i+1;j<nums.length;j++){
                 num=gcd(num,nums[j]);
                 if(num==k) cnt++;
+                if(num<k) break;
             }
         }
         return cnt;
