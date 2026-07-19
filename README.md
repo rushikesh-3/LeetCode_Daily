@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1020-number-of-enclaves) |
 | [1200-minimum-absolute-difference](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1200-minimum-absolute-difference) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1248-count-number-of-nice-subarrays) |
+| [1250-check-if-it-is-a-good-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1250-check-if-it-is-a-good-array) |
 | [1254-number-of-closed-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1254-number-of-closed-islands) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1288-remove-covered-intervals](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1288-remove-covered-intervals) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0390-elimination-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0390-elimination-game) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1248-count-number-of-nice-subarrays) |
+| [1250-check-if-it-is-a-good-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1250-check-if-it-is-a-good-array) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -696,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0204-count-primes) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1250-check-if-it-is-a-good-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1250-check-if-it-is-a-good-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
