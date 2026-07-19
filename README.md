@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2196-create-binary-tree-from-descriptions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2293-min-max-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2293-min-max-game) |
+| [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2574-left-and-right-sum-differences](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2574-left-and-right-sum-differences) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -696,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Memoization
