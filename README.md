@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2196-create-binary-tree-from-descriptions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2293-min-max-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2293-min-max-game) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2574-left-and-right-sum-differences](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2574-left-and-right-sum-differences) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -701,6 +703,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1250-check-if-it-is-a-good-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1250-check-if-it-is-a-good-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
