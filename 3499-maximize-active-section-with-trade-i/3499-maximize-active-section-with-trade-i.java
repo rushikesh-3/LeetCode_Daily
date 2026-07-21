@@ -1,36 +1,51 @@
 class Solution {
     public int maxActiveSectionsAfterTrade(String s) {
-        int totalOnes = 0;
-        int prevZeroCount = -1;
-        int currentZeroCount = 0;
-        int maxGain = 0;
+        int ones = 0;
+        int n = s.length();
+        for(char ch : s.toCharArray()){
+            if(ch == '1') ones++;
+        }
 
-        for (int i = 0; i < s.length(); i++) {
-            if (s.charAt(i) == '1') {
-                totalOnes++;
-                // If we just finished a block of 0s
-                if (currentZeroCount > 0) {
-                    if (prevZeroCount != -1) {
-                        // Calculate the gain of merging previous 0-block and current 0-block
-                        maxGain = Math.max(maxGain, prevZeroCount + currentZeroCount);
-                    }
-                    // Current 0-block becomes the previous 0-block for the next iteration
-                    prevZeroCount = currentZeroCount;
-                    currentZeroCount = 0;
-                }
-            } else {
-                // Increment size of the current 0-block
-                currentZeroCount++;
+        int fo = -1;
+        for(int j = 0; j < n; j++){
+            if(s.charAt(j) == '0'){
+                fo = j;
+                break;
             }
+        }
+
+        if(fo == -1) return n; 
+
+        int oo = -1;
+        for(int i = n - 1; i >= 0; i--){
+            if(s.charAt(i) == '0'){
+                oo = i;
+                break;
+            }
+        }
+
+        if(oo == fo) return ones; 
+
+        List<Integer> ls = new ArrayList<>();
+
+        int cnt = 1; 
+        for(int i = fo + 1; i <= oo; i++){
+            if(s.charAt(i) == s.charAt(i - 1)){
+                cnt++;
+            } else {
+                ls.add(cnt);
+                cnt = 1; 
+            }
+        }
+        ls.add(cnt);
+        
+        int max = ones;
+        
+        for(int i = 0; i < ls.size() - 2; i += 2){
+            int currentGain = ls.get(i) + ls.get(i + 2);
+            max = Math.max(max, ones + currentGain);
         }
         
-        // Edge case: handle the final block of 0s if the string ends with '0'
-        if (currentZeroCount > 0) {
-            if (prevZeroCount != -1) {
-                maxGain = Math.max(maxGain, prevZeroCount + currentZeroCount);
-            }
-        }
-
-        return totalOnes + maxGain;
+        return max;
     }
 }
