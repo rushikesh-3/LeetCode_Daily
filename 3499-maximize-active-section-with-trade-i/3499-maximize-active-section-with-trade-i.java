@@ -41,7 +41,7 @@ class Solution {
         
         int max = ones;
         
-        for(int i = 0; i < ls.size() - 2; i += 2){
+        for(int i = 0; i < ls.size() - 2; i +=2){
             int currentGain = ls.get(i) + ls.get(i + 2);
             max = Math.max(max, ones + currentGain);
         }
