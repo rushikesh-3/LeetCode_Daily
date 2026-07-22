@@ -1,5 +1,4 @@
-SELECT max(salary) as SecondHighestSalary
-    from Employee
-    where salary<(
-        select max(salary) from Employee
-    ) 
+select (SELECT DISTINCT salary  
+FROM Employee
+ORDER BY salary DESC
+LIMIT 1,1) as SecondHighestSalary
