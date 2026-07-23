@@ -1,11 +1,7 @@
-SELECT DISTINCT
-    l1.Num AS ConsecutiveNums
-FROM
-    Logs l1,
-    Logs l2,
-    Logs l3
-WHERE
-    l1.Id = l2.Id - 1
-    AND l2.Id = l3.Id - 1
-    AND l1.Num = l2.Num
-    AND l2.Num = l3.Num;
+select distinct a1.num as ConsecutiveNums 
+    from Logs a1
+    join Logs a2
+    on a1.id=a2.id+1
+    join Logs a3
+    on a2.id=a3.id+1
+    where a1.num=a2.num and a2.num=a3.num 
