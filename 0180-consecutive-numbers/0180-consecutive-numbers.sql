@@ -1,7 +1,7 @@
-select distinct a1.num as ConsecutiveNums 
-    from Logs a1
-    join Logs a2
-    on a1.id=a2.id+1
-    join Logs a3
-    on a2.id=a3.id+1
-    where a1.num=a2.num and a2.num=a3.num 
+select distinct num as ConsecutiveNums 
+    from(
+        select num,
+            lead(num,1) over(order by id) n1,
+            lag(num,1) over(order by id) n2
+            from Logs
+    )t where num=n1 and num=n2
