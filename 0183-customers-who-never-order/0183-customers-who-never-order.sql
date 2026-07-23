@@ -1,5 +1,5 @@
-SELECT c.name as Customers 
-    FROM Customers c
+select name as 'Customers'
+    from Customers  c
     left join Orders o
-    on c.id=o.customerId
-    where o.id is null;
+    on c.id=o.customerId 
+    where o.id is null
