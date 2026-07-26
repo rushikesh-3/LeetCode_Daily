@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0334-increasing-triplet-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0624-maximum-distance-in-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0624-maximum-distance-in-arrays) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0695-max-area-of-island) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0724-find-pivot-index](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0724-find-pivot-index) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0263-ugly-number) |
 | [0390-elimination-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0390-elimination-game) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1248-count-number-of-nice-subarrays) |
 | [1250-check-if-it-is-a-good-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1250-check-if-it-is-a-good-array) |
@@ -394,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0881-boats-to-save-people](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0977-squares-of-a-sorted-array) |
