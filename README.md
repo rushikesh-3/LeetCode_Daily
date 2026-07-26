@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0322-coin-change) |
 | [0334-increasing-triplet-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0334-increasing-triplet-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
+| [0456-132-pattern](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0456-132-pattern) |
 | [0624-maximum-distance-in-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0624-maximum-distance-in-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0695-max-area-of-island) |
@@ -525,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0155-min-stack) |
+| [0456-132-pattern](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0456-132-pattern) |
 | [0844-backspace-string-compare](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -575,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
+| [0456-132-pattern](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0456-132-pattern) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0938-range-sum-of-bst](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0938-range-sum-of-bst) |
 | [1004-max-consecutive-ones-iii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1004-max-consecutive-ones-iii) |
@@ -742,4 +745,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1833-maximum-ice-cream-bars) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0456-132-pattern) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
