@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1020-number-of-enclaves) |
+| [1046-last-stone-weight](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1046-last-stone-weight) |
 | [1200-minimum-absolute-difference](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1200-minimum-absolute-difference) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1248-count-number-of-nice-subarrays) |
 | [1250-check-if-it-is-a-good-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1250-check-if-it-is-a-good-array) |
@@ -723,6 +724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0239-sliding-window-maximum) |
+| [1046-last-stone-weight](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1046-last-stone-weight) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Monotonic Queue
 |  |
