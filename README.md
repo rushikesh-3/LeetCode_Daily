@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0740-delete-and-earn) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0746-min-cost-climbing-stairs) |
+| [0877-stone-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0905-sort-array-by-parity) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0390-elimination-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0390-elimination-game) |
 | [0486-predict-the-winner](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
+| [0877-stone-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0877-stone-game) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1248-count-number-of-nice-subarrays) |
 | [1250-check-if-it-is-a-good-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1250-check-if-it-is-a-good-array) |
@@ -651,6 +653,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0790-domino-and-tromino-tiling) |
+| [0877-stone-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0877-stone-game) |
 | [1143-longest-common-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -769,4 +772,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
