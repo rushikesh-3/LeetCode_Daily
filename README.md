@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0918-maximum-sum-circular-subarray) |
 | [0930-binary-subarrays-with-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0930-binary-subarrays-with-sum) |
+| [0931-minimum-falling-path-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0931-minimum-falling-path-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1004-max-consecutive-ones-iii) |
@@ -685,6 +686,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0790-domino-and-tromino-tiling](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0790-domino-and-tromino-tiling) |
 | [0877-stone-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0877-stone-game) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0918-maximum-sum-circular-subarray) |
+| [0931-minimum-falling-path-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0931-minimum-falling-path-sum) |
 | [1143-longest-common-subsequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -741,6 +743,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0221-maximal-square) |
 | [0695-max-area-of-island](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0733-flood-fill) |
+| [0931-minimum-falling-path-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0931-minimum-falling-path-sum) |
 | [1020-number-of-enclaves](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1260-shift-2d-grid) |
