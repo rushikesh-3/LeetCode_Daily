@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1598-crawler-log-folder](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1598-crawler-log-folder) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1732-find-the-highest-altitude) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1833-maximum-ice-cream-bars](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -686,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2140-solving-questions-with-brainpower](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2140-solving-questions-with-brainpower) |
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3129-find-all-possible-stable-binary-arrays-i) |
