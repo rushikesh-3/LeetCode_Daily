@@ -1,18 +1,27 @@
 class Solution {
-    Integer[][] dp;
-    public int minimumTotal(List<List<Integer>> t) {
-        int n=t.size();
-        dp=new Integer[n][n]; 
-        return solve(t,0,0);
-    }
+    public int minimumTotal(List<List<Integer>> arr) {
+        int n=arr.size();
+        int[][] dp=new int[n][n];
 
-    public int solve(List<List<Integer>> t,int i,int j){
-        if(i==t.size()-1) return t.get(i).get(j);
+        dp[0][0]=arr.get(0).get(0);
+        int min=Integer.MAX_VALUE;
+        for(int i=1;i<n;i++){
+            int m=arr.get(i).size();
+            for(int j=0;j<m;j++){
+                if(j==0){
+                    dp[i][j]=dp[i-1][j];
+                }else if(j==m-1){
+                    dp[i][j]=dp[i-1][j-1];
+                }else{
+                    dp[i][j]=Math.min(dp[i-1][j],dp[i-1][j-1]);
+                }
+                dp[i][j]+=arr.get(i).get(j);
+            }
+        }
 
-        if(dp[i][j]==null){
-            dp[i][j]=t.get(i).get(j)+Math.min(solve(t,i+1,j+1),solve(t,i+1,j));
-        } 
-
-        return dp[i][j];
+        for(int i=0;i<n;i++){
+            min=Math.min(min,dp[n-1][i]);
+        }
+        return min;
     }
 }
