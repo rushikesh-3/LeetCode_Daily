@@ -1,27 +1,20 @@
 class Solution {
-    public int minimumTotal(List<List<Integer>> arr) {
-        int n=arr.size();
-        int[][] dp=new int[n][n];
+    Integer[][] dp;
+    public int minimumTotal(List<List<Integer>> ls) {
+        int n=ls.size();
+        dp=new Integer[n][n];
+        return helper(0,0,ls);
+    }
+    private int helper(int i,int j,List<List<Integer>> ls){
+        int n=ls.size();
+        int m=ls.get(i).size();
 
-        dp[0][0]=arr.get(0).get(0);
-        int min=Integer.MAX_VALUE;
-        for(int i=1;i<n;i++){
-            int m=arr.get(i).size();
-            for(int j=0;j<m;j++){
-                if(j==0){
-                    dp[i][j]=dp[i-1][j];
-                }else if(j==m-1){
-                    dp[i][j]=dp[i-1][j-1];
-                }else{
-                    dp[i][j]=Math.min(dp[i-1][j],dp[i-1][j-1]);
-                }
-                dp[i][j]+=arr.get(i).get(j);
-            }
-        }
+        if(i>=n || j>=m) return Integer.MAX_VALUE;
 
-        for(int i=0;i<n;i++){
-            min=Math.min(min,dp[n-1][i]);
-        }
-        return min;
+        if(i==n-1)return ls.get(i).get(j);
+
+        if(dp[i][j]!=null) return dp[i][j];
+
+        return dp[i][j]=ls.get(i).get(j)+Math.min(helper(i+1,j,ls),helper(i+1,j+1,ls));
     }
 }
