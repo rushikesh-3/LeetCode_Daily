@@ -14,17 +14,22 @@
  * }
  */
 class Solution {
-    TreeNode prev;
     public void flatten(TreeNode root) {
-       if(root==null) return ;
-       
-       flatten(root.right);
-       flatten(root.left);
-       
-       root.left=null;
-       root.right=prev;
-
-        prev=root;
+        if(root==null) return ;
+        Queue<TreeNode> q=new LinkedList<>();
+        solve(root,q);
+        q.poll();
+        while(!q.isEmpty()){
+            TreeNode cur=q.poll();
+            root.left=null;
+            root.right=cur;
+            root=cur;
+        }
     }
-    
+    void solve(TreeNode root,Queue<TreeNode> q){
+        if(root==null) return;
+        q.offer(root);
+        solve(root.left,q);
+        solve(root.right,q);
+    }
 }
