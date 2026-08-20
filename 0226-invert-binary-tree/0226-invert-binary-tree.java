@@ -16,12 +16,25 @@
 class Solution {
     public TreeNode invertTree(TreeNode root) {
         if(root==null) return null;
-        TreeNode cur=root.left;
-        root.left=root.right;
-        root.right=cur;
 
-        invertTree(root.left);
-        invertTree(root.right);
+        Queue<TreeNode> q=new LinkedList<>();
+        q.offer(root);
+
+        while(!q.isEmpty()){
+            int n=q.size();
+            for(int i=0;i<n;i++){
+                TreeNode cur=q.poll();
+                if(cur.left!=null ){
+                    q.offer(cur.left);
+                }
+                if(cur.right!=null){
+                    q.offer(cur.right);
+                }
+                TreeNode temp=cur.left;
+                cur.left=cur.right;
+                cur.right=temp;
+            }
+        }
         return root;
     }
 }
