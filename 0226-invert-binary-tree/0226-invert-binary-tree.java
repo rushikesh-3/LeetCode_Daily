@@ -15,11 +15,10 @@
  */
 class Solution {
     public TreeNode invertTree(TreeNode root) {
-        if(root==null) return root;
-
-        TreeNode curr=root.left;
+        if(root==null) return null;
+        TreeNode cur=root.left;
         root.left=root.right;
-        root.right=curr;
+        root.right=cur;
 
         invertTree(root.left);
         invertTree(root.right);
