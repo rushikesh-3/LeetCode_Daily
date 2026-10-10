@@ -1,24 +1,25 @@
 class Solution {
     public String reverseVowels(String s) {
         
-        int l=0,r=s.length()-1;
-        char[] arr=s.toCharArray();
-        while(l<r){
-            String ss="aeiouAEIOU";
-            if(ss.contains(String.valueOf(s.charAt(l))) && ss.contains(String.valueOf(s.charAt(r)))){
-                char ch=arr[l];
-                arr[l]=arr[r];
-                arr[r]=ch;
-                l++;
-                r--;
-            }
-            else if(!ss.contains(String.valueOf(s.charAt(l)))){
-                l++;
-            }
-            else if(!ss.contains(String.valueOf(s.charAt(r)))){
-                r--;
+        int left=0,right=s.length()-1;
+        String st="AEIOUaeiou";
+        char[] ch=s.toCharArray();
+        while(left<right){
+            char l=s.charAt(left);
+            char r=s.charAt(right);
+
+            if(st.contains(String.valueOf(l)) && st.contains(String.valueOf(r))){
+                char temp=ch[left];
+                ch[left]=ch[right];
+                ch[right]=temp;
+                left++;
+                right--;
+            }else if(!st.contains(String.valueOf(l))){
+                left++;
+            }else if(!st.contains(String.valueOf(r))){
+                right--;
             }
         }
-        return new String(arr);
+        return new String(ch);
     }
 }
