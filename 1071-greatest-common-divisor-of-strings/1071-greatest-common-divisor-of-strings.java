@@ -7,9 +7,10 @@ class Solution {
 
         int num=gcd(n,m);
 
-        return str1.substring(0,num);
+        return str2.substring(0,num);
     }
-    public int gcd(int n,int m){
+
+    public static int gcd(int n,int m){
         while(m!=0){
             int temp=m;
             m=n%m;
