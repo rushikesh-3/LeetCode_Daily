@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0456-132-pattern](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0456-132-pattern) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0494-target-sum) |
 | [0506-relative-ranks](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0506-relative-ranks) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0263-ugly-number) |
 | [0390-elimination-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0390-elimination-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0877-stone-game) |
@@ -454,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0451-sort-characters-by-frequency) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0881-boats-to-save-people](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0881-boats-to-save-people) |
