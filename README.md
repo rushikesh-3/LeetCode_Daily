@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0219-contains-duplicate-ii) |
 | [0221-maximal-square](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0228-summary-ranges) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0347-top-k-frequent-elements) |
@@ -461,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0242-valid-anagram) |
 | [0324-wiggle-sort-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0347-top-k-frequent-elements) |
