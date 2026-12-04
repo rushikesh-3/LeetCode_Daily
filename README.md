@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2574-left-and-right-sum-differences](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2574-left-and-right-sum-differences) |
+| [2679-sum-in-a-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2679-sum-in-a-matrix) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -487,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2679-sum-in-a-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2679-sum-in-a-matrix) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3536-maximum-product-of-two-digits) |
@@ -693,6 +695,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2293-min-max-game](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2293-min-max-game) |
 | [2390-removing-stars-from-a-string](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2390-removing-stars-from-a-string) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [2679-sum-in-a-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2679-sum-in-a-matrix) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3379-transformed-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3379-transformed-array) |
 | [3612-process-string-with-special-operations-i](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3612-process-string-with-special-operations-i) |
@@ -807,6 +810,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1905-count-sub-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1905-count-sub-islands) |
+| [2679-sum-in-a-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2679-sum-in-a-matrix) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 | [3212-count-submatrices-with-equal-frequency-of-x-and-y](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/3212-count-submatrices-with-equal-frequency-of-x-and-y) |
@@ -823,6 +827,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/1046-last-stone-weight) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [2679-sum-in-a-matrix](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/2679-sum-in-a-matrix) |
 ## Monotonic Queue
 |  |
 | ------- |
