@@ -1,7 +1,7 @@
-with cts as(
-    select *,
-    sum(weight)over ( order by turn) as wei
-    from Queue 
+with cts as (
+    select person_name ,
+        sum(weight) over (order by turn) as we
+        from Queue 
 )
 select person_name from cts
-where wei<=1000 order by wei desc limit 1;
+where we<=1000 order by we desc limit 1;
