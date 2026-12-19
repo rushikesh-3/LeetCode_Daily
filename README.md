@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0027-remove-element) |
 | [0039-combination-sum](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0053-maximum-subarray) |
@@ -403,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0125-valid-palindrome) |
@@ -615,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0144-binary-tree-preorder-traversal) |
@@ -723,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0063-unique-paths-ii) |
@@ -886,6 +890,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0042-trapping-rain-water) |
 | [0456-132-pattern](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0456-132-pattern) |
 ## Ordered Set
 |  |
