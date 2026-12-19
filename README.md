@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0130-surrounded-regions) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0198-house-robber) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0219-contains-duplicate-ii) |
@@ -780,6 +782,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rushikesh-3/LeetCode_Daily/tree/master/0547-number-of-provinces) |
