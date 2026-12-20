@@ -1,5 +1,10 @@
-select w1.id as id
-    from Weather w1
-    join Weather w2
-    where DateDiff(w1.recordDate ,w2.recordDate )=1
-    && w1.temperature >w2.temperature 
+with cts as (
+    select id,
+    temperature as cur,
+    recordDate ,
+    lag(temperature) over(order by recordDate ) as lg,
+    lag(recordDate ) over(order by recordDate ) as pd
+    from Weather
+)
+select id from cts
+where lg<cur && datediff(recordDate ,pd)=1;
