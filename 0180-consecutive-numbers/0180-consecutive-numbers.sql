@@ -1,7 +1,9 @@
+with cts as(
+    select num,
+    lead(num) over(order by id) as ld,
+    lag(num) over(order by id) as lg
+    from Logs
+)
 select distinct num as ConsecutiveNums 
-    from(
-        select num,
-            lead(num,1) over(order by id) n1,
-            lag(num,1) over(order by id) n2
-            from Logs
-    )t where num=n1 and num=n2
+    from cts
+    where lg=num && num=ld;
